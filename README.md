@@ -6,6 +6,12 @@
 
 ![主界面](docs/界面预览.png)
 
+## 下载
+
+免安装版（Windows 10 / 11 64 位，解压即用）：
+
+**[Releases · v1.1.0](https://github.com/shaochen626/image-ocr-app/releases/tag/v1.1.0)** · `ImageOCR_Offline_Win10_v1.1.0.zip`（104.6 MB）
+
 ## 特性
 
 - **纯离线**：识别引擎与模型全部内置，运行期间不发起任何网络请求，图片不离开本机
