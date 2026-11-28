@@ -2,6 +2,8 @@
 
 > 这个项目是由 DeepSeek V4.1 Flash 生成的，如有问题可提交至 [Issue](https://github.com/shaochen626/image-ocr-app/issues)。
 >
+> 我们不对生成的内容负任何责任。
+>
 > Windows 上完全离线的图片 OCR 工具：不联网、不上传，双击即用。
 
 ![主界面](docs/界面预览.png)
