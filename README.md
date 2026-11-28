@@ -61,7 +61,7 @@ image-ocr-app/
 
 ## 从源码运行
 
-```bash
+```bat
 python -m venv .venv
 .venv\Scripts\activate
 pip install rapidocr-onnxruntime pillow tkinterdnd2 pyinstaller
