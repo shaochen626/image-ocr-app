@@ -64,10 +64,10 @@ if __name__ == "__main__":
         shutil.copy2(readme_src, os.path.join(dist, "使用说明.txt"))
 
     # 打包便携 zip
-    archive = os.path.join(HERE, "dist", f"{APP_NAME}_离线版_Win10")
+    archive = os.path.join(HERE, "dist", f"{APP_NAME}_Win10")
     if os.path.exists(archive + ".zip"):
         os.remove(archive + ".zip")
     shutil.make_archive(archive, "zip", os.path.join(HERE, "dist"), APP_NAME)
     size = os.path.getsize(archive + ".zip") / 1024 / 1024
     print(f"\n完成：dist/{APP_NAME}/{APP_NAME}.exe")
-    print(f"便携包：dist/{APP_NAME}_离线版_Win10.zip  ({size:.1f} MB)")
+    print(f"便携包：dist/{APP_NAME}_Win10.zip  ({size:.1f} MB)")

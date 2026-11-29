@@ -3,8 +3,8 @@
 
 TEMPLATE = """VSVersionInfo(
   ffi=FixedFileInfo(
-    filevers=(1, 1, 0, 0),
-    prodvers=(1, 1, 0, 0),
+    filevers=(1, 2, 0, 0),
+    prodvers=(1, 2, 0, 0),
     mask=0x3f,
     flags=0x0,
     OS=0x40004,
@@ -16,12 +16,12 @@ TEMPLATE = """VSVersionInfo(
     StringFileInfo([
       StringTable('080404b0', [
         StringStruct('CompanyName', 'shaochen626'),
-        StringStruct('FileDescription', '图片转文字 · 离线版'),
-        StringStruct('FileVersion', '1.1.0.0'),
+        StringStruct('FileDescription', '图片转文字 · 本地/在线 OCR'),
+        StringStruct('FileVersion', '1.2.0.0'),
         StringStruct('InternalName', 'ImageOCR'),
         StringStruct('OriginalFilename', '图片转文字.exe'),
-        StringStruct('ProductName', '图片转文字 离线版'),
-        StringStruct('ProductVersion', '1.1.0.0'),
+        StringStruct('ProductName', '图片转文字'),
+        StringStruct('ProductVersion', '1.2.0.0'),
         StringStruct('LegalCopyright', 'github.com/shaochen626'),
       ])
     ]),
